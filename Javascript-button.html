@@ -11,9 +11,23 @@
     <script>
         function createButton()
         {
-            var createdButton = document.createElement("button");
-            createdButton.innerText = "JavaScript button"
-            document.querySelector("body").appendChild(createdButton);
+            var buttonDomElement = document.createElement("button");
+            
+            buttonDomElement.onclick = function()
+            {
+                var img = document.createElement("img")
+                img.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG01Pn12ueIL82KHlfpjuZy3D6lFA8ha8sXVZW5dOp6Q&s=10"
+                img.width = "300"
+                img.style.margin = "20px"
+                img.height = "300"
+
+                document.querySelector("body").appendChild(img)
+            }
+
+
+
+            buttonDomElement.innerText = "JavaScript button"
+            document.querySelector("body").appendChild(buttonDomElement);
         }
 
         createButton();
@@ -34,6 +48,8 @@
         }
 
         createOrderdList();
+        createOrderdList();
+        
 
     </script>
     
