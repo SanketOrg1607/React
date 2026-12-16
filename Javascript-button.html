@@ -18,6 +18,23 @@
 
         createButton();
 
+        function createOrderdList()
+        {
+            var orderedList = document.createElement("ol");
+            var li1 = document.createElement("li");
+            li1.innerText = "Java";
+            var li2 = document.createElement("li")
+            li2.innerText = "Python";
+
+            orderedList.appendChild(li1);
+            orderedList.appendChild(li2);
+
+            document.querySelector("body").appendChild(orderedList)
+
+        }
+
+        createOrderdList();
+
     </script>
     
 </body>
