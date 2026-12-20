@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=" />
+    <title>paragraph_ReactElement</title>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      const paragraph_ReactElement = React.createElement(
+        "p",
+        null,
+        "React JS is a JavaScript Library",
+      );
+      ReactDOM.render(paragraph_ReactElement, document.getElementById("root"));
+    </script>
+  </body>
+</html>
