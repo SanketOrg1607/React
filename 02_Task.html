@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>
+      #container {
+        width: 800px;
+        height: 200px;
+        padding: 20px;
+        background-color: lightsalmon;
+        box-shadow: 0 0 10px black;
+        margin: 20px;
+      }
+    </style>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </body>
+  <div id="root"></div>
+
+  <script type="text/babel">
+    // function createContainer()
+    // {
+    //        const div = (
+    // <div id="container">
+    //     <h1>HTML Container</h1>
+    // </div>
+    //     );
+    // return div;
+
+    // }
+
+    function createContainer(title) {
+      return (
+        <div id="container">
+          <h1>{title}</h1>
+        </div>
+      );
+    }
+
+    // ReactDOM.render([div, div, div], document.getElementById("root"));
+        ReactDOM.render([createContainer("HTML Section"),
+            createContainer("CSS Section"),
+            createContainer("JS Section")
+        ], document.getElementById("root"));
+
+  </script>
+</html>
