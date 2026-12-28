@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>
+      .card {
+        width: 270px;
+        height: 100%;
+        padding: 250;
+        box-shadow: 0 0 10px black;
+        text-align: center;
+      }
+      .card-container{
+        display: flex;
+        justify-content: space-evenly;
+      }
+    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cricketers</title>
+  </head>
+  <body>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </body>
+  <div id="root"></div>
+
+  <script type="text/babel">
+    // want to add multiple names for card add paramaters
+    function createCard(image,name) {
+      return (
+        <div className="card">
+          <img
+            src={image}
+            width="100%"
+            height="200"
+          />
+          <h3>{name}</h3>
+        </div>
+      );
+    }
+
+    function multipleCard() {
+      return (
+        <div className="card-container">
+          {createCard("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi23iLGEZI0zboc6MMVdTfHi-B9dPn3h-ngbeJZRX8aA&s=10","Rohit Sharma")}
+          {createCard("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBLCl5g4hUQuqw0Ns-3MnCLzEYphLIiepldAaVYQcmQQ&s=10","Virat Kohli")}
+          {createCard("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhlslODYaMfFM72w1nzq89Qm-eDGxLlIwInWPxzuovuw&s=10","Sachin Tendulkar")}
+          {createCard("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfn8WUqgVoGM7d_2PDZ8WP3z4jbPVvrCMK3L2bHlw0aw&s=10","Chris Gayle")}
+        </div>
+      );
+    }
+
+    // want to add multiple cards use array or seperate function
+    ReactDOM.render(multipleCard(), document.getElementById("root"));
+  </script>
+</html>
