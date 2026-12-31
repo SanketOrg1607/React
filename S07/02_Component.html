@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <head>
+        <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    </head>
+</head>
+<body>
+
+    <script type="text/babel">
+        function CreateList()
+        {
+             return(
+                <ol>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JS</li>    
+                 </ol>
+             )
+        }
+        function App()
+        {
+            return(
+                <div>
+                    <CreateList/>
+                    <CreateList></CreateList>
+                    <CreateList/>
+                </div>
+            )
+        }
+        ReactDOM.render(<App/>,document.getElementById("root"))
+
+        //  functions : 1. To reuse the UI 2. To pass the dynamic data also
+    </script>
+    
+    <div id="root">
+        <!-- All React Elements Should be Placed here -->
+    </div>
+</body>
+</html>
